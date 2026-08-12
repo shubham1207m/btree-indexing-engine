@@ -1,0 +1,16 @@
+# Compiled Java class files
+*.class
+bin/
+out/
+target/
+
+# IntelliJ configuration files
+.idea/
+*.iml
+
+# Day 9 Runtime Database Test Files
+*.db
+
+# System files
+.DS_Store
+Thumbs.db
